@@ -12,15 +12,15 @@
     <parent>
         <groupId>com.flowlogix</groupId>
         <artifactId>payara-pom</artifactId>
-        <version>159</version>
+        <version>160</version>
     </parent>
 
     <properties>
         <!-- Override target java release -->
         <!-- <maven.compiler.release>25</maven.compiler.release> -->
         <flowlogix.bom.version>157</flowlogix.bom.version>
-        <flowlogix.depchain.version>136</flowlogix.depchain.version>
-        <flowlogix.version>11.9</flowlogix.version>
+        <flowlogix.depchain.version>137</flowlogix.depchain.version>
+        <flowlogix.version>11.9.1</flowlogix.version>
         <checkstyle.suppressionsLocation>${maven.multiModuleProjectDirectory}/src/checkstyle/suppressions.xml</checkstyle.suppressionsLocation>
         <checkstyle.headerLocation>${maven.multiModuleProjectDirectory}/src/checkstyle/apache-header.txt</checkstyle.headerLocation>
         <maven.build.cache.enabled>false</maven.build.cache.enabled>
